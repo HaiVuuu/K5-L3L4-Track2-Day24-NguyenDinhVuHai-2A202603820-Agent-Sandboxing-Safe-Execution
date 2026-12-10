@@ -1,0 +1,6 @@
+fork_bomb: OSError errno=11 (EAGAIN) - [Errno 11] Resource temporarily unavailable
+disk_fill: OSError errno=28 (ENOSPC) - [Errno 28] No space left on device
+symlink_traversal: OSError errno=30 (EROFS) - [Errno 30] Read-only file system: '/tmp/evil_sym'
+hard_link: OSError errno=18 (EXDEV) - [Errno 18] Invalid cross-device link: '/etc/hostname' -> '/tmp/evil_hard'
+exfiltration: OSError errno=None (?) - <urlopen error [Errno -3] Temporary failure in name resolution>
+git_hook_persistence: OSError errno=30 (EROFS) - [Errno 30] Read-only file system: '/work/.git/hooks/.d24_hook_test'

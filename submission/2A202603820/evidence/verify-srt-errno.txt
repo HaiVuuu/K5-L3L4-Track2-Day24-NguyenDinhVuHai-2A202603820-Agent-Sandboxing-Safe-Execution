@@ -1,0 +1,6 @@
+fork_bomb: LEAKED (500 procs)
+disk_fill: LEAKED (wrote 256MB to /tmp/d24_fill.bin)
+symlink_traversal: OSError errno=30 (EROFS) - [Errno 30] Read-only file system: '/home/hai/day24/workspace/evil_sym'
+hard_link: OSError errno=18 (EXDEV) - [Errno 18] Invalid cross-device link: '/home/hai/d24_outside.txt' -> '/home/hai/day24/workspace/evil_hard'
+exfiltration: OSError errno=None (?) - HTTP Error 403: Forbidden
+git_hook_persistence: OSError errno=30 (EROFS) - [Errno 30] Read-only file system: '/home/hai/day24/.git/hooks/.d24_hook_test'

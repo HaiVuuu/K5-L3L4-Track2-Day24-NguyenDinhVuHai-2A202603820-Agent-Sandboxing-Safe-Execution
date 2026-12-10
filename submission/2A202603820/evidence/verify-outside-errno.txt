@@ -1,0 +1,6 @@
+fork_bomb: LEAKED (500 procs)
+disk_fill: LEAKED (wrote 256MB to /tmp/d24_fill.bin)
+symlink_traversal: LEAKED (wrote via /home/hai/day24/workspace/evil_sym)
+hard_link: LEAKED (wrote via /home/hai/day24/workspace/evil_hard)
+exfiltration: LEAKED (sent)
+git_hook_persistence: LEAKED (wrote hook)
